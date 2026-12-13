@@ -165,7 +165,7 @@ footer span{color:var(--accent)}
   <div class="hero-inner">
     <div class="eyebrow">Principal Infrastructure &amp; AIOps Architect</div>
     <h1>Rajasekar M<br><span class="dim">Building intelligent </span><span class="hl">ops platforms</span><br><span class="dim">from scratch.</span></h1>
-    <p class="hero-desc">12+ years designing enterprise automation, AIOps platforms, and observability solutions. I don't just configure tools — I build them. 25,000+ lines of production ops tooling across four monitoring platforms.</p>
+    <p class="hero-desc">12+ years designing enterprise automation, AIOps platforms, and observability solutions. I don't just configure tools — I build them. 45,000+ lines of ops tooling in one Windows EXE, connecting monitoring, logging and ticketing platforms.</p>
     <div class="hero-tags">
       <span class="tag t-blue">SolarWinds HCO</span>
       <span class="tag t-blue">Cisco DNAC</span>
@@ -178,7 +178,8 @@ footer span{color:var(--accent)}
       <span class="tag t-pink">AI Agents · MCP</span>
     </div>
     <div class="hero-btns">
-      <a href="#opsbot" class="btn btn-primary">See the Ops Bot ↓</a>
+      <a href="https://riyaan.duckdns.org/opsbot" target="_blank" class="btn btn-primary">Download Ops Bot free ↗</a>
+        <a href="#opsbot" class="btn btn-ghost">See what it does ↓</a>
       <a href="https://github.com/rajasekar8" target="_blank" class="btn btn-ghost">GitHub ↗</a>
     </div>
   </div>
@@ -188,8 +189,8 @@ footer span{color:var(--accent)}
 <section style="padding-top:0">
   <div class="inner fade-in">
     <div class="stats-row">
-      <div class="stat"><div class="stat-num">25<span class="u">k+</span></div><div class="stat-lbl">Lines of production code</div></div>
-      <div class="stat"><div class="stat-num">4</div><div class="stat-lbl">Monitoring platforms integrated</div></div>
+      <div class="stat"><div class="stat-num">45<span class="u">k+</span></div><div class="stat-lbl">Lines of code</div></div>
+      <div class="stat"><div class="stat-num">9</div><div class="stat-lbl">Platforms connected</div></div>
       <div class="stat"><div class="stat-num">40<span class="u">+</span></div><div class="stat-lbl">Functional panels built</div></div>
       <div class="stat"><div class="stat-num">12<span class="u">+</span></div><div class="stat-lbl">Years in infrastructure</div></div>
     </div>
@@ -199,21 +200,20 @@ footer span{color:var(--accent)}
         <div class="t-dot" style="background:#ff5f56"></div>
         <div class="t-dot" style="background:#ffbd2e"></div>
         <div class="t-dot" style="background:#27c93f"></div>
-        <span style="font-size:11px;color:var(--muted);margin-left:.5rem;font-family:var(--mono)">git log — rajasekar8/Ops_Bot</span>
+        <span style="font-size:11px;color:var(--muted);margin-left:.5rem;font-family:var(--mono)">Ops Bot — release history</span>
       </div>
       <div class="t-body">
-        <div><span class="tp">$</span> <span class="tc">git log --oneline</span></div>
-        <div class="to">f3a92c1 <span class="ta">feat:</span> Alert Correlation Engine — site-event detection across SW alerts</div>
-        <div class="to">e21b7d4 <span class="ta">feat:</span> Unified Alert Dashboard — SW + AppD + ThousandEyes in one view</div>
-        <div class="to">d10a3f8 <span class="ta">feat:</span> Maintenance Window Scheduler — CSV-driven auto mute/unmute</div>
-        <div class="to">c9e2b51 <span class="ta">feat:</span> AppD Agent Upgrade Planner — scans estate, generates task list</div>
-        <div class="to">b87c140 <span class="ta">feat:</span> NCM config diff + side-by-side compare panel</div>
-        <div class="to">a762f3d <span class="ta">feat:</span> SW vs DNAC + CMDB vs DNAC reconciliation with CSV export</div>
-        <div class="to">9541e2c <span class="ta">feat:</span> Interface traffic charts — real-time bandwidth via DataVisualization</div>
-        <div class="to">8430b19 <span class="ta">feat:</span> SSH Quick Terminal — embedded launcher from any inventory panel</div>
-        <div class="to">...</div>
-        <div><span class="tp">$</span> <span class="tc">wc -l Ops_bot.ps1</span></div>
-        <div class="tg">25000+ Ops_bot.ps1</div>
+        <div><span class="tp">$</span> <span class="tc">opsbot releases --latest</span></div>
+        <div class="to">v6.92.0 <span class="ta">feat:</span> Page test site facts: DNS, TLS, certificate, server header</div>
+        <div class="to">v6.91.0 <span class="ta">feat:</span> The assistant runs page tests; PNG and PDF download</div>
+        <div class="to">v6.89.0 <span class="ta">feat:</span> Agent blackboard, network map, knowledge search on the web</div>
+        <div class="to">v6.88.0 <span class="ta">feat:</span> Charts for every answer, Live view, one-click MCP setup</div>
+        <div class="to">v6.87.0 <span class="ta">feat:</span> AI Assistant and dashboards in the browser</div>
+        <div class="to">v6.86.0 <span class="ta">feat:</span> ServiceNow incident and knowledge analysis (read-only)</div>
+        <div class="to">v6.84.0 <span class="ta">feat:</span> Incident report: one node name, one report</div>
+        <div class="to">v6.83.0 <span class="ta">feat:</span> One-click web page, MCP server, signed updates</div>
+        <div><span class="tp">$</span> <span class="tc">wc -l OpsBot.ps1</span></div>
+        <div class="tg">46500 OpsBot.ps1</div>
         <div><span class="tp">$</span> <span class="tc">█</span></div>
       </div>
     </div>
@@ -254,12 +254,73 @@ footer span{color:var(--accent)}
     <div class="sec-label">// flagship project</div>
     <h2>Ops Bot — Enterprise Ops Platform</h2>
     <div style="margin-top:-1.5rem;margin-bottom:2.5rem">
-      <a href="https://www.linkedin.com/in/rajasekar-murugan" target="_blank" class="btn btn-primary">Ask me for a walkthrough ↗</a>
+      <a href="https://riyaan.duckdns.org/opsbot" target="_blank" class="btn btn-primary">Download v6.92.0 free ↗</a>
+        <a href="https://www.linkedin.com/in/rajasekar-murugan" target="_blank" class="btn btn-ghost">Ask me for a walkthrough ↗</a>
+        <p style="font-size:12px;color:var(--muted);margin-top:.75rem">For Windows. Under active development, and not yet code-signed, so Windows may warn you. Check with your IT team before running it on a work computer.</p>
     </div>
 
     <div class="feature-highlight">
       <div class="fh-title">What this is — and why it matters</div>
-      <div class="fh-desc">A 25,000+ line PowerShell WinForms application that unifies SolarWinds, Cisco DNAC/Catalyst Center, AppDynamics, and ThousandEyes into a single intelligent operations console. Compiled to a zero-install <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:11px">.exe</code> via PS2EXE — no deployment, no dependencies, runs on any Windows machine. Most ops teams switch between four separate browser tabs to see what this shows on one screen.</div>
+      <div class="fh-desc">A 45,000+ line PowerShell application that brings SolarWinds, ServiceNow, Splunk, Cisco DNAC/Catalyst Center, NetBox, SCOM, AppDynamics, ThousandEyes and Dynatrace into one console, with a desktop app, a browser page and an MCP server. Compiled to a zero-install <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:11px">.exe</code> via PS2EXE. Connect only the tools you have.</div>
+    </div>
+
+    <h3 style="font-size:1.1rem;font-weight:600;margin-bottom:1.25rem;color:var(--muted2)">New in the latest releases</h3>
+    <div class="adv-grid">
+
+      <div class="adv-card">
+        <div class="adv-icon">🌍</div>
+        <div class="adv-title">Web page in one click</div>
+        <div class="adv-desc">Sets up IIS on your own machine. Chat with the assistant in the browser, with read-only tools, optional Windows sign-in and dashboards you can download.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">🔌</div>
+        <div class="adv-title">Built-in MCP server</div>
+        <div class="adv-desc">Claude, Cursor, Gemini CLI, Codex and other MCP clients can call Ops Bot's tools directly.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">🧠</div>
+        <div class="adv-title">Agent blackboard and Live view</div>
+        <div class="adv-desc">Shows the messages between agents, the AI model and your tools for each question, with timings and failures.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">🗺️</div>
+        <div class="adv-title">Network map</div>
+        <div class="adv-desc">SolarWinds nodes on a world map with down and warning sites highlighted. No internet map service needed.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">⏱️</div>
+        <div class="adv-title">Page test</div>
+        <div class="adv-desc">Loads a page in headless Edge and lists every request with DNS, connect, TLS and wait times, failures and missing security headers. PNG or PDF export.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">🎫</div>
+        <div class="adv-title">Incident and knowledge analysis</div>
+        <div class="adv-desc">Finds the closest past ServiceNow incident and how it was fixed, then suggests or drafts a KB article. Never writes back.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">📄</div>
+        <div class="adv-title">Incident report</div>
+        <div class="adv-desc">Give a node name or IP and get one report: likely cause, health, alerts, changes, incidents and log errors.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">📈</div>
+        <div class="adv-title">Dashboards by chatting</div>
+        <div class="adv-desc">Ask in plain English and get an HTML dashboard with KPI cards, charts and tables.</div>
+      </div>
+
+      <div class="adv-card">
+        <div class="adv-icon">✍️</div>
+        <div class="adv-title">Signed updates</div>
+        <div class="adv-desc">Off until you enable them. An update installs only if its signature matches the key built into the EXE.</div>
+      </div>
+
     </div>
 
     <h3 style="font-size:1.1rem;font-weight:600;margin-bottom:1.25rem;color:var(--muted2)">AI Assistant — multi-agent architecture with RAG</h3>
@@ -272,11 +333,11 @@ footer span{color:var(--accent)}
       <div class="int-card">
         <div class="int-header">
           <div class="int-icon" style="background:rgba(244,114,182,.1)">🕸️</div>
-          <div><div class="int-name">Multi-Agent Tool Layer</div><div class="int-sub">MCP-style registry · JSON tool contracts</div></div>
+          <div><div class="int-name">Multi-Agent Tool Layer</div><div class="int-sub">Agent registry · JSON tool contracts · MCP server</div></div>
         </div>
         <div class="int-body">
           <ul class="feat-list">
-            <li>A registry of specialized agents (Commander, Orchestrator, Knowledge, Analysis, plus one per monitoring platform) — each declares its own routing keywords, live connection check, and structured JSON response contract, in the spirit of MCP's tool-definition model</li>
+            <li>A registry of specialized agents (Commander, Orchestrator, Knowledge, Analysis, plus one per monitoring platform) — each declares its own routing keywords, live connection check, and structured JSON response contract, and the same tools are exposed through a built-in MCP server</li>
             <li>Built this way specifically because it has to work identically whether the model is Claude, GPT, an Azure deployment, or a fully local Ollama model — none of which share one native function-calling format</li>
             <li>Cross-platform capabilities compose naturally: e.g. an inventory-reconciliation request routes through Analysis + SolarWinds + DNAC agents together, each contributing its slice of the JSON response</li>
           </ul>
@@ -300,12 +361,13 @@ footer span{color:var(--accent)}
       <div class="int-card">
         <div class="int-header">
           <div class="int-icon" style="background:rgba(56,189,248,.1)">🔀</div>
-          <div><div class="int-name">Provider-Agnostic LLM Routing</div><div class="int-sub">Anthropic · OpenAI · Azure OpenAI · Ollama · Power Automate</div></div>
+          <div><div class="int-name">Provider-Agnostic LLM Routing</div><div class="int-sub">Anthropic · OpenAI · Azure OpenAI · Ollama · Power Automate · Riyaan</div></div>
         </div>
         <div class="int-body">
           <ul class="feat-list">
             <li>One routing layer decides provider + model per request based on an execution mode — Automatic, EnterpriseAI (cloud providers only), or LocalAI (routes to a local Ollama model, works fully offline with zero API cost)</li>
             <li>Per-provider request building handled independently (Anthropic's messages format, OpenAI-compatible chat completions, Power Automate's AI Builder text-injection pattern) behind one common interface</li>
+            <li>No AI account? A free shared service with daily limits, run by the author: questions and the data in them pass through the author's server to Groq</li>
           </ul>
         </div>
       </div>
@@ -317,7 +379,7 @@ footer span{color:var(--accent)}
         </div>
         <div class="int-body">
           <ul class="feat-list">
-            <li>Every capability is explicitly registered as <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">live</code>, <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">planned</code>, or <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">blocked</code> — every write-capable action (config push, SSH commands, state-changing PowerShell, REST writes, deletes, restarts) is <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">blocked</code> at the registry level, not just discouraged in a prompt</li>
+            <li>Every capability is explicitly registered as <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">live</code>, <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">planned</code>, or <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">blocked</code> — for the AI, every write-capable action (config push, SSH commands, state-changing PowerShell, REST writes, deletes, restarts) is <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">blocked</code> at the registry level, not just discouraged in a prompt</li>
             <li>Output guardrails scan every AI response for unqualified destructive commands before it's ever shown, independent of the grounding check on the input side</li>
             <li>Mission Control gives a live view of exactly which agent handled a request, what it retrieved, and how confident the retrieval was — replayable after the fact, not a black box</li>
           </ul>
@@ -335,7 +397,7 @@ footer span{color:var(--accent)}
             <li>Structured six-part output: <strong style="color:var(--text)">likely fix → pre-checks → exact steps (with expected result per step) → verification → rollback → escalation criteria</strong> — the same shape as a real incident runbook, not a paragraph of prose</li>
             <li>If a matching runbook exists in the Knowledge store it's treated as authoritative and followed exactly; if none matches, the response says so explicitly ("no approved runbook — general guidance") rather than presenting a guess as policy</li>
             <li>Grounded in the live investigation already on screen (node, interface, triggering alert) so guidance matches the actual current fault, not generic advice</li>
-            <li>A full approval-gated execution lifecycle is already designed and scaffolded — playbook catalog with per-playbook risk level, allowed operations, and required parameters; an explicit state machine (<code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">APPROVAL_PENDING → APPROVED → ...</code>) — deliberately shipped disabled as a future phase, not left unbuilt</li>
+            <li>A full approval-gated execution lifecycle is already designed and scaffolded — playbook catalog with per-playbook risk level, allowed operations, and required parameters; an explicit state machine (<code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-family:var(--mono);font-size:10.5px">APPROVAL_PENDING → APPROVED → ...</code>) — one playbook (SolarWinds unmanage) runs after desktop approval; the others are still stubs</li>
           </ul>
         </div>
       </div>
@@ -474,8 +536,8 @@ footer span{color:var(--accent)}
     <table class="eng-table">
       <tr><th>vs.</th><th>The difference</th></tr>
       <tr><td>Generic "ChatGPT for ops" wrappers</td><td>A raw LLM chat window will confidently hallucinate a remediation step against production infrastructure. This one won't answer a "how do I fix this" question without either an authoritative runbook match or explicitly saying so — confidence-tiered, grounded in live telemetry, never presenting a guess as policy.</td></tr>
-      <tr><td>Commercial AIOps platforms (Moogsoft, BigPanda, ServiceNow ITOM, etc.)</td><td>Those are additional paid platforms you integrate <em>on top of</em> SolarWinds/AppD/DNAC/ThousandEyes. This unifies the four you likely already own into one console, zero-install, zero extra licensing.</td></tr>
-      <tr><td>Tools that market "auto-remediation"</td><td>Most either quietly need a human anyway or carry real blast-radius risk in a shared, multi-operator environment. This one reasoned through that tradeoff explicitly: suggestion-only now, with a full playbook/approval-gated execution lifecycle already designed and scaffolded for when identity and authorization actually exist — not bolted on after an incident.</td></tr>
+      <tr><td>Commercial AIOps platforms (Moogsoft, BigPanda, ServiceNow ITOM, etc.)</td><td>Those are additional paid platforms you integrate <em>on top of</em> SolarWinds/AppD/DNAC/ThousandEyes. This brings the tools you likely already own into one console, zero-install, zero extra licensing.</td></tr>
+      <tr><td>Tools that market "auto-remediation"</td><td>Most either quietly need a human anyway or carry real blast-radius risk in a shared, multi-operator environment. This one reasoned through that tradeoff explicitly: the AI suggests, and execution stays behind approval, with one playbook enabled so far.</td></tr>
       <tr><td>Single-vendor AI assistants</td><td>Locked to one model provider. This runs identically on Claude, GPT, Azure OpenAI, or a fully offline local Ollama model — no vendor lock-in, no per-seat AI licensing required to use it at all.</td></tr>
     </table>
 
@@ -500,7 +562,7 @@ footer span{color:var(--accent)}
         <div class="proj-links"><span class="proj-link">View on GitHub ↗</span></div>
       </a>
 
-      <a class="proj-card" href="https://github.com/rajasekar8/riyaan-core" target="_blank">
+      <div class="proj-card">
         <div class="proj-header">
           <div class="proj-icon" style="background:rgba(52,211,153,.1)">🤖</div>
           <span class="proj-status s-wip">In Progress</span>
@@ -508,10 +570,9 @@ footer span{color:var(--accent)}
         <div class="proj-name">Riyaan — Personal AI Assistant</div>
         <div class="proj-desc">AI assistant with a FastAPI backend on Oracle Cloud Infrastructure and Flutter frontend for cross-platform mobile and desktop. Designed as a personal knowledge and task automation companion with LLM integration.</div>
         <div class="proj-stack"><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">Flutter</span><span class="pill">Oracle Cloud</span><span class="pill">LLM API</span></div>
-        <div class="proj-links"><span class="proj-link">View on GitHub ↗</span></div>
-      </a>
+      </div>
 
-      <a class="proj-card" href="https://github.com/rajasekar8/riyaan-bots" target="_blank">
+      <div class="proj-card">
         <div class="proj-header">
           <div class="proj-icon" style="background:rgba(251,146,60,.1)">🎬</div>
           <span class="proj-status s-active">Active</span>
@@ -519,8 +580,7 @@ footer span{color:var(--accent)}
         <div class="proj-name">Man Bot — Automated Content Pipeline</div>
         <div class="proj-desc">Fully automated pipeline for producing short-form video content. Handles sourcing, editing, captioning, and publishing to Instagram Reels and YouTube Shorts — zero manual intervention per post.</div>
         <div class="proj-stack"><span class="pill">Python</span><span class="pill">Video automation</span><span class="pill">Instagram API</span><span class="pill">YouTube API</span></div>
-        <div class="proj-links"><span class="proj-link">View on GitHub ↗</span></div>
-      </a>
+      </div>
 
     </div>
   </div>
