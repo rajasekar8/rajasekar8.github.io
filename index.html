@@ -178,7 +178,7 @@ footer span{color:var(--accent)}
       <span class="tag t-pink">AI Agents · MCP</span>
     </div>
     <div class="hero-btns">
-      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download OpsBot 1.1.5 free ↗</a>
+      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download OpsBot 1.1.15 free ↗</a>
         <a href="#opsbot" class="btn btn-ghost">See what it does ↓</a>
       <a href="https://github.com/rajasekar8" target="_blank" class="btn btn-ghost">GitHub ↗</a>
     </div>
@@ -204,6 +204,15 @@ footer span{color:var(--accent)}
       </div>
       <div class="t-body">
         <div><span class="tp">$</span> <span class="tc">opsbot releases --latest</span></div>
+        <div class="to">v1.1.15 <span class="ta">feat:</span> Incident Gateway resolves and reopens its tickets; noise report</div>
+        <div class="to">v1.1.14 <span class="ta">feat:</span> One outbox for every ticket, each with its own correlation id</div>
+        <div class="to">v1.1.13 <span class="ta">feat:</span> Incident Gateway opens tickets: propose or auto, limits, storm brake</div>
+        <div class="to">v1.1.12 <span class="ta">feat:</span> ServiceNow tickets for monitoring become one-click cards</div>
+        <div class="to">v1.1.11 <span class="ta">feat:</span> "Stop monitoring web-01 for 3 hours" asked in plain words</div>
+        <div class="to">v1.1.10 <span class="ta">feat:</span> The CMDB compared with the monitoring tools</div>
+        <div class="to">v1.1.8 <span class="ta">feat:</span> AI Platform Admin: the health of every connected tool, read only</div>
+        <div class="to">v1.1.7 <span class="ta">feat:</span> Incident Gateway: one ticket per group of alerts</div>
+        <div class="to">v1.1.6 <span class="ta">feat:</span> AI Employee hands what it cannot fix to the AI Incident Manager</div>
         <div class="to">v1.1.5 <span class="ta">feat:</span> Device logins: SSH and SNMP (v2c, v3 SHA-256/AES) saved once, used everywhere</div>
         <div class="to">v1.1.4 <span class="ta">feat:</span> AI Incident Manager asks A2A agents and MCP tools before every ticket</div>
         <div class="to">v1.1.3 <span class="ta">feat:</span> Skills check: 117 everyday requests in 20 skills, all handled right</div>
@@ -245,7 +254,7 @@ footer span{color:var(--accent)}
         <div class="to">v0.47.0 <span class="ta">feat:</span> Troubleshoot mode; decisions from Teams and mail buttons</div>
         <div class="to">v0.46.0 <span class="ta">feat:</span> Every action in the log; problem report to the developer</div>
         <div><span class="tp">$</span> <span class="tc">opsbot --about</span></div>
-        <div class="tg">OpsBot 1.1.5 · one EXE · 14 integrations · AI Incident Manager · MCP server and client · A2A · REST API · plugins · 680+ automated tests</div>
+        <div class="tg">OpsBot 1.1.15 · one EXE · 14 integrations · AI Incident Manager · Incident Gateway · AI Platform Admin · MCP server and client · A2A · REST API · plugins · 720+ automated tests</div>
         <div><span class="tp">$</span> <span class="tc">█</span></div>
       </div>
     </div>
@@ -286,7 +295,7 @@ footer span{color:var(--accent)}
     <div class="sec-label">// flagship project</div>
     <h2>OpsBot — an AI operations engineer in one EXE</h2>
     <div style="margin-top:-1.5rem;margin-bottom:2.5rem">
-      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download v1.1.5 free ↗</a>
+      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download v1.1.15 free ↗</a>
       <a href="https://github.com/rajasekar8/OpsBot" target="_blank" class="btn btn-ghost">Repository, guide and screenshots ↗</a>
       <a href="https://github.com/rajasekar8/OpsBot/blob/main/docs/GUIDE.md" target="_blank" class="btn btn-ghost">How to use it ↗</a>
       <p style="font-size:12px;color:var(--muted);margin-top:.75rem">For Windows 10, 11 and Server 2016+. One file, nothing to install; try <code>opsbot.exe --demo</code> first. Not yet code-signed, so Windows may warn you. Check with your IT team before running it on a work computer.</p>
@@ -314,6 +323,16 @@ footer span{color:var(--accent)}
         <div class="adv-icon">🚨</div>
         <div class="adv-title">AI Incident Manager</div>
         <div class="adv-desc">Opens the ServiceNow incident when an alert is not fixed in time, turns new alerts into work notes instead of duplicates, links children to their root, and in a major outage opens the problem ticket and calls the MIM bridge in Teams. Before each ticket it asks the other tools' AI agents (A2A) and MCP tools again. Fully agentic, with a switch per step.</div>
+      </div>
+      <div class="adv-card">
+        <div class="adv-icon">🧭</div>
+        <div class="adv-title">Incident Gateway</div>
+        <div class="adv-desc">One ServiceNow ticket per group of alerts, notes instead of duplicates, held while flapping or in maintenance. Starts in shadow mode; then a person's click or an admin's rule. Never opens a ticket twice, resolves it when all is clear, and reads its state back. A noise report shows the noisiest groups.</div>
+      </div>
+      <div class="adv-card">
+        <div class="adv-icon">🛠️</div>
+        <div class="adv-title">AI Platform Admin</div>
+        <div class="adv-desc">The health of every connected tool, read only and cached, with a report to download. Compares the CMDB with the monitoring tools, and turns monitoring requests, asked in words or in ServiceNow tickets, into one-click cards.</div>
       </div>
       <div class="adv-card">
         <div class="adv-icon">💬</div>
