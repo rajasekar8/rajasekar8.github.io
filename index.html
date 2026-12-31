@@ -178,7 +178,7 @@ footer span{color:var(--accent)}
       <span class="tag t-pink">AI Agents · MCP</span>
     </div>
     <div class="hero-btns">
-      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download OpsBot 1.1.15 free ↗</a>
+      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download OpsBot 1.1.39 free ↗</a>
         <a href="#opsbot" class="btn btn-ghost">See what it does ↓</a>
       <a href="https://github.com/rajasekar8" target="_blank" class="btn btn-ghost">GitHub ↗</a>
     </div>
@@ -204,6 +204,19 @@ footer span{color:var(--accent)}
       </div>
       <div class="t-body">
         <div><span class="tp">$</span> <span class="tc">opsbot releases --latest</span></div>
+        <div class="to">v1.1.39 <span class="ta">feat:</span> The shared web page answers uptime monitors</div>
+        <div class="to">v1.1.37 <span class="ta">feat:</span> PDFs read in the background, ready at once after a restart</div>
+        <div class="to">v1.1.36 <span class="ta">feat:</span> PDF files in Knowledge, each read safely on its own</div>
+        <div class="to">v1.1.35 <span class="ta">feat:</span> Maintenance windows exact on the nights the clocks change</div>
+        <div class="to">v1.1.34 <span class="ta">feat:</span> Two OpsBots on one server never overwrite each other's settings</div>
+        <div class="to">v1.1.31 <span class="ta">feat:</span> Every connection follows the proxy set in Windows</div>
+        <div class="to">v1.1.27 <span class="ta">feat:</span> Friendlier first steps: the demo offered on the first page</div>
+        <div class="to">v1.1.26 <span class="ta">feat:</span> Sample plugins to try and copy</div>
+        <div class="to">v1.1.25 <span class="ta">feat:</span> Ten ready runbook examples and workflow examples</div>
+        <div class="to">v1.1.21 <span class="ta">feat:</span> ServiceNow knowledge articles in the search by meaning</div>
+        <div class="to">v1.1.19 <span class="ta">feat:</span> AI usage and cost log: feature, model and tokens, never the text</div>
+        <div class="to">v1.1.18 <span class="ta">feat:</span> Work notes, field history and SLA time of every ticket</div>
+        <div class="to">v1.1.17 <span class="ta">feat:</span> Each person sees only their own ServiceNow records</div>
         <div class="to">v1.1.15 <span class="ta">feat:</span> Incident Gateway resolves and reopens its tickets; noise report</div>
         <div class="to">v1.1.14 <span class="ta">feat:</span> One outbox for every ticket, each with its own correlation id</div>
         <div class="to">v1.1.13 <span class="ta">feat:</span> Incident Gateway opens tickets: propose or auto, limits, storm brake</div>
@@ -254,7 +267,7 @@ footer span{color:var(--accent)}
         <div class="to">v0.47.0 <span class="ta">feat:</span> Troubleshoot mode; decisions from Teams and mail buttons</div>
         <div class="to">v0.46.0 <span class="ta">feat:</span> Every action in the log; problem report to the developer</div>
         <div><span class="tp">$</span> <span class="tc">opsbot --about</span></div>
-        <div class="tg">OpsBot 1.1.15 · one EXE · 14 integrations · AI Incident Manager · Incident Gateway · AI Platform Admin · MCP server and client · A2A · REST API · plugins · 720+ automated tests</div>
+        <div class="tg">OpsBot 1.1.39 · one EXE · 14 integrations · AI Incident Manager · Incident Gateway · AI Platform Admin · MCP server and client · A2A · REST API · plugins · PDF knowledge · 780 automated tests</div>
         <div><span class="tp">$</span> <span class="tc">█</span></div>
       </div>
     </div>
@@ -295,7 +308,7 @@ footer span{color:var(--accent)}
     <div class="sec-label">// flagship project</div>
     <h2>OpsBot — an AI operations engineer in one EXE</h2>
     <div style="margin-top:-1.5rem;margin-bottom:2.5rem">
-      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download v1.1.15 free ↗</a>
+      <a href="https://github.com/rajasekar8/OpsBot/releases/latest" target="_blank" class="btn btn-primary">Download v1.1.39 free ↗</a>
       <a href="https://github.com/rajasekar8/OpsBot" target="_blank" class="btn btn-ghost">Repository, guide and screenshots ↗</a>
       <a href="https://github.com/rajasekar8/OpsBot/blob/main/docs/GUIDE.md" target="_blank" class="btn btn-ghost">How to use it ↗</a>
       <p style="font-size:12px;color:var(--muted);margin-top:.75rem">For Windows 10, 11 and Server 2016+. One file, nothing to install; try <code>opsbot.exe --demo</code> first. Not yet code-signed, so Windows may warn you. Check with your IT team before running it on a work computer.</p>
@@ -414,11 +427,11 @@ footer span{color:var(--accent)}
       <div class="int-card">
         <div class="int-header">
           <div class="int-icon" style="background:rgba(52,211,153,.1)">📚</div>
-          <div><div class="int-name">Retrieval you can inspect</div><div class="int-sub">BM25 · embeddings · RRF · local rerank · SQLite vectors</div></div>
+          <div><div class="int-name">Retrieval you can inspect</div><div class="int-sub">BM25 · embeddings · RRF · local rerank · built-in vectors</div></div>
         </div>
         <div class="int-body">
           <ul class="feat-list">
-            <li>Word search (BM25) and meaning search (embeddings from Ollama, OpenAI or Azure) fused by Reciprocal Rank Fusion; vectors kept in an embedded SQLite with sqlite-vec</li>
+            <li>Word search (BM25) and meaning search (embeddings from Ollama, OpenAI or Azure) fused by Reciprocal Rank Fusion; vectors kept in OpsBot's own database, nothing to install</li>
             <li>An AI in your own network can rerank the candidates 0 to 10 so only helpful passages reach the answering model</li>
             <li>A glass-box page shows chunking, word weights, every candidate's score and why it was or was not given</li>
           </ul>
